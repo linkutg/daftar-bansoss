@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berhasil Daftar - Bansos Kemensos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .bg-green-main {
+                background-color: #00D085;
+            }
+            .text-green-main {
+                color: #00D085;
+            }
+            .bg-green-light {
+                background-color: #E0F9ED;
+            }
+            .rounded-2\.5xl {
+                border-radius: 20px;
+            }
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        green: {
+                            main: '#00D085',
+                            light: '#E0F9ED'
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-green-main min-h-screen font-sans flex flex-col items-center justify-center p-5">
+
+    <!-- Kartu Utama -->
+    <div class="bg-white rounded-2.5xl shadow-lg w-full max-w-md p-8 text-center">
+
+        <!-- Ikon Centang -->
+        <div class="flex justify-center mb-6">
+            <div class="w-20 h-20 rounded-full bg-green-light flex items-center justify-center">
+                <i class="fa fa-check text-4xl text-green-main font-bold"></i>
+            </div>
+        </div>
+
+        <!-- Judul -->
+        <h1 class="text-gray-800 text-[clamp(1.6rem,3vw,2rem)] font-extrabold leading-tight mb-5">
+            TERIMAKASIH SUDAH<br>
+            MELAKUKAN PENDAFTARAN<br>
+            BANSOS
+        </h1>
+
+        <!-- Isi Pesan -->
+        <p class="text-gray-500 text-base leading-relaxed mb-8 px-2">
+            Data Anda telah kami terima dan sedang kami proses. Kami akan mengirimkan informasi selanjutnya melalui WhatsApp Anda.
+        </p>
+
+        <!-- Tombol -->
+        <button id="kembaliBtn" class="w-full bg-green-main text-white font-medium py-4 rounded-xl text-lg hover:bg-green-600 transition-colors">
+            Kembali ke Beranda
+        </button>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-white/80 text-sm mt-8">
+        © 2026 Pendaftaran Bansos Pemerintah
+    </div>
+
+
+    <!-- SCRIPT PINDAH HALAMAN -->
+    <script>
+        const tombolKembali = document.getElementById('kembaliBtn');
+        tombolKembali.addEventListener('click', () => {
+            // Pindah ke halaman utama
+            window.location.href = "index.html";
+        });
+    </script>
+
+</body>
+</html>
